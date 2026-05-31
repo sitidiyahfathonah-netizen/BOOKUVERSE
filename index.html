@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKUVERSE</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Limelight&display=swap" rel="stylesheet">
+
+    <link rel="short icon" href="assets/img/homebk.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css" />
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body class=" bg-amber-950 text-white relative " >
+<header id="navbar" class="bg-amber-950 fixed w-full top-0 left-0 h-20 text-white z-50 flex items-center shadow-md">
+    <nav class="container flex justify-between items-center px-4 mx-auto w-full h-full">
+        <div class="font-limelight text-xl sm:text-2xl z-50 tracking-wider">BOOKUVERSE</div>
+
+        <div id="nav-menu" class="absolute top-0 left-[-100%] min-h-[80vh] w-full bg-amber-950/80 backdrop-blur-sm flex items-center justify-center duration-300 overflow-hidden z-40 lg:static lg:min-h-fit lg:w-auto lg:bg-transparent md:backdrop-blur-none lg:flex">
+            <ul class="relative z-10 flex flex-col items-center gap-8 lg:flex-row lg:gap-5 text-white">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#books" class="nav-link">Books</a></li>
+                <li><a href="#review" class="nav-link">Review</a></li>
+            </ul>
+
+            <div class="absolute bottom-[-30px] -right-10 z-10 opacity-90 md:hidden">
+            </div>
+
+            <div class="absolute -top-5 left-5 rotate-90 z-10 opacity-90 md:hidden">
+            </div>
+        </div>
+
+        <div class="flex items-center text-2xl cursor-pointer z-50 text-white lg:hidden" id="hamburger">
+            <i class="ri-menu-4-line text-2xl sm:text-3xl"></i>
+        </div>
+    </nav>
+</header>
+<!---------------HOME--------------------->
+<main>
+    <section id="home" class="pt-20 relative bg-cover bg-center min-h-screen flex items-center text-white"
+    style="background-image: url('asset/img/home.png');">
+    <div class="absolute inset-0 bg-black/75  z-0"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-10 w-full">
+                
+                <div class="w-full space-y-5 flex flex-col items-center lg:items-start text-center lg:text-left relative z-10">
+                    <h1 class="text-3xl sm:text-5xl font-bold leading-tight">
+                        <span class="text-orange-700">Books</span> open a
+                        <br> universe of
+                        <span class="text-orange-700"><br>imagination</span>
+                    </h1> 
+
+                    <p class="font-jost text-sm sm:text-base text-white">
+                        Step into a world where every page tells a story,
+                        <br class="hidden lg:block"> every chapter sparks imagination,
+                        <br class="hidden lg:block"> and every book becomes a new journey.
+                    </p>
+
+                    <div class="flex flex-col gap-2 sm:flex-row md:gap-4 lg:pt-5 xl:pt-10 w-full justify-center lg:justify-start items-center">
+                      <a href="#books" class="btn bg-orange-700 text-white px-6 py-2.5 rounded flex items-center gap-2 transition hover:bg-orange-800">
+                        <span>Explore Books</span>
+                    </a>
+
+                    <a href="#books" class="btn bg-orange-700 border-orange-700 text-white px-6 py-2.5 rounded flex items-center gap-2 transition hover:bg-orange-800">
+                        <span>Read Books</span>
+                        </a>
+                    </div>
+
+
+                    <p class="text-xs font-jost text-white">
+                        Join thousands of readers and explore stories from every universe.
+                    </p>
+                
+                    <div class="flex items-center gap-5 mt-5 text-lg justify-center lg:justify-start w-full">
+                         <i class="ri-instagram-line text-slate-300 hover:text-orange-700 duration-300 cursor-pointer"></i>
+                         <i class="ri-tiktok-line text-slate-300 hover:text-orange-700 duration-300 cursor-pointer"></i>
+                         <i class="ri-facebook-fill text-slate-300 hover:text-orange-700 duration-300 cursor-pointer"></i>
+                    </div>
+                </div>
+            </div>
+         </div>
+    </section>
+
+    <!-------------------- About Section ------------------------>
+<section id="about" class="py-24 relative bg-cover bg-center text-white w-full min-h-[85vh] flex items-center"
+    style="background-image: url('asset/img/about.png');">
+    
+    <div class="absolute inset-0 bg-black/75 z-0"></div>
+
+    <div class="container mx-auto px-4 relative z-10 w-full">
+        
+        <div class="text-center mb-6 lg:mb-10">
+            <h2 class="font-jost text-3xl sm:text-4xl font-bold">About Us</h2>
+            <p class="text-xs sm:text-sm text-gray-300 mt-1">Follow instruction for more</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center w-full">
+            
+            <div class="flex justify-center lg:justify-start w-full relative pt-6 lg:pt-12 items-end">
+                <div class="w-72 h-72 bg-orange-800 rounded-full blur-3xl opacity-20 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10"></div>
+                
+                <img src="asset/img/chairbook.png" alt="Cozy Reading Room" class="w-full max-w-lg lg:max-w-xl object-contain drop-shadow-2xl transform lg:translate-y-6">
+            </div>
+
+            <div class="flex flex-col space-y-6 w-full text-center lg:text-left relative lg:min-h-[400px] justify-between">
+                
+                <div class="space-y-4 pt-4">
+                    <h3 class="text-2xl sm:text-4xl font-bold leading-tight">
+                        Build your <br class="hidden lg:block">
+                        <span class="text-orange-700 font-jost">reading</span> habit
+                    </h3>
+                    
+                    <p class="text-xs sm:text-sm text-white leading-relaxed max-w-sm mx-auto lg:mx-0">
+                        Discover a cozy space where stories inspire imagination, knowledge grows through every page, and reading becomes part of your daily life.
+                    </p>
+
+                    <p class="text-xs sm:text-sm text-white leading-relaxed max-w-md mx-auto lg:mx-0 pt-2">
+                        Bookuverse helps you explore meaningful stories, timeless classics, and inspiring adventures that make every reading moment unforgettable.
+                    </p>
+                </div>
+            </div>
+        </div> 
+    </div>
+ </section>
+
+
+<!---------Books------------>
+<section id="books" class="scroll-mt-20 py-20 relative bg-cover bg-center text-white w-full" style="background-image: url(asset/img/books.png);">
+    <div class="absolute inset-0 bg-black/75 z-0"></div>
+    <div class="container mx-auto px-4 relative z-10">
+        
+        <div class="text-center mb-16">
+            <h2 class="font-jost text-3xl sm:text-5xl font-bold">Choice Your Book</h2>
+        </div>
+
+       
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- 1. BUKU HUJAN -->
+            <div class="bg-[#432818]/60 backdrop-blur-sm p-5 rounded-2xl flex items-center gap-5 shadow-2xl hover:scale-105 duration-300 border border-white/5 relative">
+                <img src="asset/img/Hujan.png" alt="Hujan" class="w-24 h-32 rounded-lg object-cover shadow-md">
+                <div>
+                    <h3 class="font-bold text-xl">Hujan</h3>
+                    <p class="text-gray-400 text-sm mt-1">Tere Liye</p>
+                    <div class="flex items-center gap-1 mt-2 mb-3">
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-white"></i>
+                    </div>
+                </div>
+                <a href="https://books.google.com" target="_blank" class="absolute inset-0 z-10 rounded-2xl"></a>
+            </div>
+
+            <!-- 2. SEPORSI MIE AYAM -->
+            <div class="bg-[#432818]/60 backdrop-blur-sm p-5 rounded-2xl flex items-center gap-5 shadow-2xl hover:scale-105 duration-300 border border-white/5 relative">
+                <img src="asset/img/seporsi mie ayam sebelum mati.jpg" alt="Seporsi Mie Ayam" class="w-24 h-32 rounded-lg object-cover shadow-md">
+                <div>
+                    <h3 class="font-bold text-lg">Seporsi Mie Ayam <br> Sebelum Mati</h3>
+                    <p class="text-gray-400 text-sm mt-1">Tere Liye</p>
+                    <div class="flex items-center gap-1 mt-2 mb-3">
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-white"></i>
+                    </div>
+                </div>
+                <a href="https://books.google.com" target="_blank" class="absolute inset-0 z-10 rounded-2xl"></a>
+            </div>
+
+            <!-- 3. HARRY POTTER -->
+            <div class="bg-[#432818]/60 backdrop-blur-sm p-5 rounded-2xl flex items-center gap-5 shadow-2xl hover:scale-105 duration-300 border border-white/5 relative">
+                <img src="asset/img/harry potter.jpg" alt="Harry Potter" class="w-24 h-32 rounded-lg object-cover shadow-md">
+                <div>
+                    <h3 class="font-bold text-lg leading-tight">Harry Potter and <br> Philosopher's Stone</h3>
+                    <p class="text-gray-400 text-sm mt-1">J.K Rowling</p>
+                    <div class="flex items-center gap-1 mt-2 mb-3">
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-white"></i>
+                    </div>
+                </div>
+                <a href="https://books.google.com" target="_blank" class="absolute inset-0 z-10 rounded-2xl"></a>
+            </div>
+
+            <!-- 4. ATOMIC HABITS -->
+            <div class="bg-[#432818]/60 backdrop-blur-sm p-5 rounded-2xl flex items-center gap-5 shadow-2xl hover:scale-105 duration-300 border border-white/5 relative">
+                <img src="asset/img/atomic habits.png" alt="Atomic Habits" class="w-24 h-32 rounded-lg object-cover shadow-md">
+                <div>
+                    <h3 class="font-bold text-xl">Atomic Habits</h3>
+                    <p class="text-gray-400 text-sm mt-1">James Clear</p>
+                    <div class="flex items-center gap-1 mt-2 mb-3">
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-white"></i>
+                    </div>
+                </div>
+                <a href="https://books.google.com" target="_blank" class="absolute inset-0 z-10 rounded-2xl"></a>
+            </div>
+
+            <!-- 5. JANJI -->
+            <div class="bg-[#432818]/60 backdrop-blur-sm p-5 rounded-2xl flex items-center gap-5 shadow-2xl hover:scale-105 duration-300 border border-white/5 relative">
+                <img src="asset/img/janji.png" alt="Janji" class="w-24 h-32 rounded-lg object-cover shadow-md">
+                <div>
+                    <h3 class="font-bold text-xl">Janji</h3>
+                    <p class="text-gray-400 text-sm mt-1">Tere Liye</p>
+                    <div class="flex items-center gap-1 mt-2 mb-3">
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-white"></i>
+                    </div>
+                </div>
+                <a href="https://books.google.com" target="_blank" class="absolute inset-0 z-10 rounded-2xl"></a>
+            </div>
+
+            <!-- 6. TENTANG KAMU -->
+            <div class="bg-[#432818]/60 backdrop-blur-sm p-5 rounded-2xl flex items-center gap-5 shadow-2xl hover:scale-105 duration-300 border border-white/5 relative">
+                <img src="asset/img/tentang kmu.jpg" alt="Tentang Kamu" class="w-24 h-32 rounded-lg object-cover shadow-md">
+                <div>
+                    <h3 class="font-bold text-xl">Tentang Kamu</h3>
+                    <p class="text-gray-400 text-sm mt-1">Tere Liye</p>
+                    <div class="flex items-center gap-1 mt-2 mb-3">
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-amber-500"></i>
+                        <i class="ri-star-fill text-white"></i>
+                    </div>
+                </div>
+                <a href="https://books.google.com" target="_blank" class="absolute inset-0 z-10 rounded-2xl"></a>
+            </div>
+
+        </div> 
+
+       
+        <div class="w-full flex justify-center mt-12 mb-6">
+            <a href="javascript:void(0);" onclick="alert('Fitur ini sedang dalam pengembangan ya! 😉')" class="inline-flex items-center gap-2 bg-orange-700 hover:bg-orange-800 text-white px-6 py-2.5 rounded-xl font-medium transition duration-300 shadow-md">
+                <span>View All Books</span>
+                <i class="ri-arrow-right-line"></i>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!----------------Review--------------------->
+<section id="review" class="w-full text-white font-sans scroll-mt-20 bg-amber-950">
+
+
+    <div class="relative w-full bg-cover bg-center py-24 text-center" 
+         style="background-image: url('asset/img/review.png');">
+        
+        
+        <div class="absolute inset-0 bg-black/50 z-0"></div>
+
+        <div class="container mx-auto px-4 relative z-10 space-y-2">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-wide font-jost">Customer Review</h2>
+            <p class="text-xs sm:text-sm text-white max-w-md mx-auto leading-relaxed">
+                See what our readers say about their experience <br> with <span class="font-bold">BOOKUVERSE</span>
+            </p>
+        </div>
+    </div>
+
+   
+    <div class="py-16 w-full">
+        <div class="container mx-auto px-4">
+            
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+                
+                <!-- CARD 1: Amanda Bones -->
+                <div class="bg-[#2d1a11] p-6 rounded-2xl flex flex-col justify-between text-center shadow-2xl border border-white/5 transition duration-300 hover:border-amber-900/50">
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center gap-1 text-amber-400 text-sm mb-4 justify-center">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-200 leading-relaxed font-light px-2">
+                            "Web ini memudahkan saya mencari buku yang saya suka"
+                        </p>
+                    </div>
+
+                    <div class="mt-6">
+                        <div class="w-full border-t border-white/10 my-4"></div>
+                        <div class="flex flex-col items-center gap-2">
+                            <img src="asset/img/review-1.jpg" alt="Amanda Bones" class="w-12 h-12 rounded-full object-cover border border-orange-800/40 shadow-inner">
+                            <div>
+                                <h4 class="font-bold text-sm tracking-wide">Amanda Bones</h4>
+                                <p class="text-[10px] text-orange-600 font-semibold tracking-wider uppercase mt-0.5">Readers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: Bella Salsabella -->
+                <div class="bg-[#2d1a11] p-6 rounded-2xl flex flex-col justify-between text-center shadow-2xl border border-white/5 transition duration-300 hover:border-amber-900/50">
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center gap-1 text-amber-400 text-sm mb-4 justify-center">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-200 leading-relaxed font-light px-2">
+                            "Web ini mempunyai buku yang menginspirasi saya"
+                        </p>
+                    </div>
+
+                    <div class="mt-6">
+                        <div class="w-full border-t border-white/10 my-4"></div>
+                        <div class="flex flex-col items-center gap-2">
+                            <img src="asset/img/review-2.jpg" alt="Bella Salsabella" class="w-12 h-12 rounded-full object-cover border border-orange-800/40 shadow-inner">
+                            <div>
+                                <h4 class="font-bold text-sm tracking-wide">Bella Salsabella</h4>
+                                <p class="text-[10px] text-orange-600 font-semibold tracking-wider uppercase mt-0.5">Readers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: Fitriani -->
+                <div class="bg-[#2d1a11] p-6 rounded-2xl flex flex-col justify-between text-center shadow-2xl border border-white/5 transition duration-300 hover:border-amber-900/50">
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center gap-1 text-amber-400 text-sm mb-4 justify-center">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-200 leading-relaxed font-light px-2">
+                            "Web ini memudahkan saya untuk mencari buku buku terbaru"
+                        </p>
+                    </div>
+
+                    <div class="mt-6">
+                        <div class="w-full border-t border-white/10 my-4"></div>
+                        <div class="flex flex-col items-center gap-2">
+                            <img src="asset/img/review-3.jpg" alt="Fitriani" class="w-12 h-12 rounded-full object-cover border border-orange-800/40 shadow-inner">
+                            <div>
+                                <h4 class="font-bold text-sm tracking-wide">Fitriani</h4>
+                                <p class="text-[10px] text-orange-600 font-semibold tracking-wider uppercase mt-0.5">Readers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div> 
+
+            <!-- FOOTER -->
+            <div class="text-center mt-24 space-y-2 pb-12">
+                <h3 class="font-limelight text-2xl sm:text-3xl font-bold tracking-wider">BOOKUVERSE</h3>
+                <p class="text-xs text-white font-light">Explore thousands of book and build your reading habit</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+                    
+
+<div class="hidden left-[0] ri-close-large-line"></div>
+<script src="main.js"></script>
+
+</body>
+</html>
